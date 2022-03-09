@@ -11,7 +11,7 @@
 ### 5.2
 
 1. How does someone empower themself in a digital world?
-* people thatd ont have access to the internet can go to a library or seek help from their school to gain access to the internet.
+* people that dont have access to the internet can go to a library or seek help from their school to gain access to the internet.
 2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
 * del norte helps students become empowered on the internet by providing resources such as chromebooks to help get more students connected to the internet.
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
