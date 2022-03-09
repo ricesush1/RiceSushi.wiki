@@ -3,8 +3,11 @@
 ### 5.1
 
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+* unlimited access to information, but there is lots of falsified data on the internet
+* provides entertainment in the form of social media and games, but can become addictive and eat into social life.
+* you can meet new people on the internet, but they can be very dangerous
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
-
+* yes, getting addicted to the internet is a genuine concern. because of my obsession with games, my grades are not as high as they could be.
 ### 5.2
 
 1. How does someone empower themself in a digital world?
