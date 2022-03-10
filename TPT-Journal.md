@@ -1,6 +1,6 @@
 # TPT 5.1-5.2
 
-## 5.1 Notes and Questions
+## 5.1
 
 ### notes
 * drones can be used for search and rescue and recreational uses, but can also have negative side effects, like military drones. 
@@ -17,10 +17,17 @@
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 * yes, getting addicted to the internet is a genuine concern. because of my obsession with games, my grades are not as high as they could be.
 
-## 5.2 Notes and Questions
+## 5.2
 
 ### notes
-* 
+* poor areas have less access to technology
+* countries like china restrict a lot of sites that countries like the us can use
+* older computers might not be able to use modern software, and they are also more vulnerable having no security updates.
+* the amish willing dont use tech
+* 90,000 kids in new jersey did not have the resources to do online learning in the beginning of covid
+* some classes at our school require at home computers and internet, which not everyone has
+* school computers block a lot of websites, some make sense, but some block the ability to research
+* some parents dont want their kids online out of fear of the dangers on the internet, like cyberbullying and leaking personal information.
 
 ### questions
 1. How does someone empower themself in a digital world?
