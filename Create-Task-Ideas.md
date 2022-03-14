@@ -7,7 +7,7 @@ there will be a button to press for the user.
 a Spotify api will be used to pull the list of songs, if this is not possible, i will create a list of popular songs manually.
 * at least one procedure
 
-*an algorithm
+* an algorithm
 there will be a random select function
 * the procedure will be called to in the form of a song output
 *text output
