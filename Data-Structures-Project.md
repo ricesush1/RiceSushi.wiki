@@ -1,2 +1,2 @@
 # Runtime
-[Replit](https://replit.com/@RiceSushi/RiceSushi#.replit)
+[Replit](https://replit.com/@RiceSushi/MenuPractice#main.py)
