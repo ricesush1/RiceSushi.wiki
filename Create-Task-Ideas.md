@@ -5,8 +5,6 @@ Random Song Generator
 there will be a button to press for the user.
 * use of a loft or collection time
 a Spotify api will be used to pull the list of songs, if this is not possible, i will create a list of popular songs manually.
-* at least one procedure
-
 * an algorithm
 there will be a random select function
 * the procedure will be called to in the form of a song output
