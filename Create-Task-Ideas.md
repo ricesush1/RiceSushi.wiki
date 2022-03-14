@@ -14,3 +14,6 @@ there will be an output of a song embed that the user can click on
 <img width="641" alt="Screen Shot 2022-03-14 at 12 38 20 PM" src="https://user-images.githubusercontent.com/89223651/158248137-af68bcef-98f8-4456-8d96-e087b9c1f422.png">
 
 (online example of a random song generator.)
+
+# Runtime
+[Replit](https://replit.com/@RiceSushi/RiceSushi#.replit)
