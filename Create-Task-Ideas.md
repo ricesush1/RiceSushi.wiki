@@ -15,5 +15,3 @@ there will be an output of a song embed that the user can click on
 
 (online example of a random song generator.)
 
-# Runtime
-[Replit](https://replit.com/@RiceSushi/RiceSushi#.replit)
