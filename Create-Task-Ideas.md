@@ -9,4 +9,4 @@ a spotify api will be used to pull the list of songs, if this is not possible, i
 # Example
 <img width="641" alt="Screen Shot 2022-03-14 at 12 38 20 PM" src="https://user-images.githubusercontent.com/89223651/158248137-af68bcef-98f8-4456-8d96-e087b9c1f422.png">
 
-(online example of a random song generator.
+(online example of a random song generator.)
