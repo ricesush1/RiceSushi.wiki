@@ -1,3 +1,9 @@
+# TPT 5.3-5.4
+
+## 5.3
+
+### notes
+
 # TPT 5.1-5.2
 
 ## 5.1
@@ -36,9 +42,3 @@
 * del norte helps students become empowered on the internet by providing resources such as chromebooks to help get more students connected to the internet.
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
 * even though del norte provides chromebooks to students, not all kids have a stable internet connection at home, making things like checking grades and submitting digital assignments significantly harder.
-
-# TPT 5.3-5.4
-
-## 5.3
-
-### notes
