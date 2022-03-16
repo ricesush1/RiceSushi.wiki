@@ -3,7 +3,23 @@
 ## 5.3
 
 ### notes
+*
 
+### questions
+1. Does the owner of the computer think this was intentional?
+2. If yes or no, justify you conclusion.
+3. How do you think this happened?
+4. Is this harmful? Was it intended to be harmful or exclude?
+5. Should it be corrected?
+6. What would you or should you do to produce a better outcome?
+
+## 5.4
+### notes
+* 
+
+### questions
+1. CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
+2. What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
 # TPT 5.1-5.2
 
 ## 5.1
