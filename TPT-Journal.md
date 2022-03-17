@@ -15,11 +15,17 @@
 
 ## 5.4
 ### notes
-* 
+* crowdsourcing is a good way of gathering data from a target audience to make improvements to the code that your audience actually wants.
+* wikipedia is the largest example of crowdsourcing, relying entirely on user input to define subjects.
+* all crypto exchanges are validated by 3 different miners to make sure the exchange is not fraudulent.
+* using API's is an example of crowdsourcing
+* forking GitHub code is also an example of crowdsourcing.
 
 ### questions
 1. CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
+i could send out a survey asking about a certain part of my site, using the data to add useful info to the site.
 2. What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
+if a survey was sent out to english classes that voted for best books, we could get a better understanding of what kind of books to recommend to students.
 # TPT 5.1-5.2
 
 ## 5.1
